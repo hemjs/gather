@@ -64,7 +64,7 @@
     "eslint-config-prettier": "10.1.9",
     "globals": "17.14.0",
     "husky": "9.1.7",
-    "lint-staged": "17.6.2",
+    "lint-staged": "17.6.3",
     "prettier": "3.10.1",
     "publint": "0.3.25",
     "release-it": "21.1.3",
